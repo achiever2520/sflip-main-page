@@ -16,7 +16,6 @@ assets/style.css    design system, layout, responsive rules
 assets/app.js       scroll reveal, magnetic CTA, 3D tilt, marquees, mobile drawer
 assets/fonts/       Pretendard (variable) + Cormorant Garamond, self-hosted
 assets/img/         proof screenshots and product shots
-verify.py           Playwright QA script
 ```
 
 ## Sections
@@ -29,30 +28,18 @@ verify.py           Playwright QA script
 6. Reviews — messages from students and workshop participants
 7. Free guides (5) and contact (1:1 · B2B)
 
-## QA
-
-```bash
-export PLAYWRIGHT_BROWSERS_PATH=/workspace/.cache/pw
-export LD_LIBRARY_PATH=/workspace/libs/root/usr/lib/x86_64-linux-gnu:$LD_LIBRARY_PATH
-python3 verify.py
-```
-
-At 1440 (desktop) and 390 (mobile) the script asserts: zero console errors, zero horizontal
-overflow, every image loaded, no leftover Korean copy, no clipped or ellipsized text, and working
-marquee, tilt, magnetic button, reveal and drawer behaviour. It writes
-`downloads/sflip_desktop.png` · `downloads/sflip_mobile.png` plus per-section shots and
-`.qa-report.json`.
-
 ## Deploy
 
-```bash
-cd projects/sflip
-git init && git add -A && git commit -m "feat: S-Flip official site (EN)"
-gh repo create achiever2520/sflip --public --source . --push
-gh api -X POST repos/achiever2520/sflip/pages -f 'source[branch]=main' -f 'source[path]=/'
-```
+Static site, no build step. GitHub Pages serves the `main` branch root (`/`), and `.nojekyll`
+keeps the `assets/` folder untouched by Jekyll.
 
-Live at `https://achiever2520.github.io/sflip/`.
+Live at `https://achiever2520.github.io/sflip-main-page/`.
+
+## QA
+
+At 1440 (desktop) and 390 (mobile viewport) the live page is checked for: HTTP 200, zero console
+errors, zero horizontal overflow, every image loaded, no leftover Korean copy, no clipped or
+ellipsized text, and working marquee, tilt, magnetic button, reveal and drawer behaviour.
 
 ## Copy rules
 
