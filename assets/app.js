@@ -151,7 +151,7 @@
     drawer.hidden = false;
     requestAnimationFrame(() => drawer.classList.add('open'));
     burger.setAttribute('aria-expanded', 'true');
-    burger.setAttribute('aria-label', 'Close menu');
+    burger.setAttribute('aria-label', '메뉴 닫기');
     doc.body.classList.add('lock');
     const first = drawer.querySelector('a');
     if (first) setTimeout(() => first.focus({ preventScroll: true }), 80);
@@ -160,7 +160,7 @@
     if (!drawer || !burger) return;
     drawer.classList.remove('open');
     burger.setAttribute('aria-expanded', 'false');
-    burger.setAttribute('aria-label', 'Open menu');
+    burger.setAttribute('aria-label', '메뉴 열기');
     doc.body.classList.remove('lock');
     closeTimer = setTimeout(() => { drawer.hidden = true; }, 420);
     if (restoreFocus) burger.focus({ preventScroll: true });

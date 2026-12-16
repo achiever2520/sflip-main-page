@@ -1,6 +1,7 @@
 /* =========================================================
-   S-FLIP — official site (English) · Saeun Kim, Founder & CEO
+   S-FLIP — official site (Korean) · 김사은, 대표
    Dark editorial edition — grid lines, halo rings, serif display
+   Latin & numerals: Cormorant Garamond / Hangul: Noto Serif KR
    ========================================================= */
 
 :root{
@@ -20,9 +21,10 @@
   --pad:clamp(20px,4.6vw,72px);
   --ease:cubic-bezier(.16,1,.3,1);
   --ease-2:cubic-bezier(.4,0,.2,1);
-  --serif:'Cormorant Garamond','Times New Roman',serif;
+  --serif:'Cormorant Garamond','Noto Serif KR','AppleMyungjo','NanumMyeongjo','Batang','Times New Roman',serif;
+  --serif-ko:'Noto Serif KR','Cormorant Garamond','AppleMyungjo','NanumMyeongjo','Batang',serif;
   --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  --mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace;
+  --mono:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono','Pretendard',sans-serif;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -694,3 +696,104 @@ h2 em,h3 em{font-style:italic; font-weight:400; color:var(--accent-2)}
   .marquee{overflow-x:auto; -webkit-mask-image:none; mask-image:none}
   .ghost-no,.f-word{transform:none !important}
 }
+
+/* =========================================================
+   KOREAN EDITION — typography tuned for Hangul
+   Hangul syllables are full-width and denser than Latin:
+   looser leading, tighter tracking, no synthetic italics.
+   Latin words and numerals still set in Cormorant Garamond.
+   ========================================================= */
+
+/* Hangul has no true italic — weight and colour carry the emphasis */
+.brand-tx i,.hero-tag,.story-quote,.contact-en,.qcard blockquote,h2 em,h3 em{font-style:normal}
+
+/* ---------- display ---------- */
+.hero-h{font-size:clamp(34px,4.8vw,70px); line-height:1.24; letter-spacing:-.03em}
+.hero-h .mask{padding-bottom:.16em; margin-bottom:-.16em}
+.hero-h em{letter-spacing:-.03em}
+.hero-tag{font-size:clamp(16px,1.45vw,20px); line-height:1.55; letter-spacing:-.015em; margin-top:20px}
+h2{line-height:1.3}
+.head-grid h2,.story-h,.free-left h2{font-size:clamp(28px,3.6vw,52px); line-height:1.3; letter-spacing:-.028em}
+.story-h{letter-spacing:-.028em}
+.system-head h3{font-size:clamp(22px,2.35vw,34px); line-height:1.34; letter-spacing:-.024em}
+.bp-h{font-size:clamp(22px,2.45vw,36px); line-height:1.32; letter-spacing:-.026em}
+.tier h3{font-size:clamp(20px,1.75vw,27px); line-height:1.3; letter-spacing:-.024em}
+.contact-h{font-size:clamp(32px,4.3vw,64px); line-height:1.16; letter-spacing:-.032em}
+.contact-en{font-size:clamp(16px,1.65vw,22px); line-height:1.4; letter-spacing:-.01em}
+.story-quote{font-size:clamp(18px,1.85vw,25px); line-height:1.55; letter-spacing:-.02em}
+.drawer-nav a{font-size:clamp(22px,6.2vw,32px); line-height:1.24; letter-spacing:-.025em}
+.qcard blockquote{font-size:clamp(16px,1.42vw,19px); line-height:1.74; letter-spacing:-.014em}
+
+/* ---------- body copy ---------- */
+body{letter-spacing:-.012em}
+.hero-sub{max-width:46ch; line-height:1.85; letter-spacing:-.012em}
+.lead{font-size:14.5px; line-height:1.92; max-width:44ch; letter-spacing:-.012em}
+.story-bad b{font-size:16.5px; line-height:1.5; letter-spacing:-.022em}
+.story-bad p{font-size:14px; line-height:1.85}
+.step h4{font-size:16px; line-height:1.45; letter-spacing:-.022em}
+.step p{font-size:13px; line-height:1.8}
+.tier-desc{font-size:13.5px; line-height:1.85}
+.tier-list li{font-size:12.8px; line-height:1.75}
+.prod-body>p{font-size:14px; line-height:1.82}
+.prod h3 i{font-style:normal}
+.cbox p{font-size:13.5px; line-height:1.82}
+.bp-lead{font-size:14px; line-height:1.9}
+.bp-list li{font-size:12.8px; line-height:1.7}
+.bp-list li::before{top:6px}
+.mode b{font-size:13.5px; letter-spacing:-.02em}
+.mode span{font-size:11.5px; line-height:1.62}
+.free-left>p{line-height:1.9; max-width:42ch}
+.free-list p{font-size:12.8px; line-height:1.68}
+.free-list li{padding:18px 0}
+.free-list b{font-size:15.5px}
+.pdesc{font-size:12.5px; line-height:1.68}
+.proof-foot p{line-height:1.85}
+.f-note{line-height:1.7}
+.crow b{letter-spacing:-.012em}
+
+/* figures that carry a Korean unit are set in the Korean serif, so digit and
+   syllable share one scale (Cormorant's short figures made 원 look oversized) */
+.tier .price b,.bp-amount b,.pnum,.hero-meta b,
+.tier h3,.cbox h3,.system-head h3,.step h4,.qcard blockquote{font-family:var(--serif-ko)}
+
+/* ---------- micro labels: keep the airy rhythm without over-tracking Hangul ---------- */
+.eyebrow{font-size:11px; letter-spacing:.08em}
+.nav-links a{font-size:11px; letter-spacing:.1em}
+.btn-sm{font-size:11.5px; letter-spacing:.04em; text-transform:none}
+.meta-row{font-size:11px; letter-spacing:.16em}
+.meta-row .lbl{letter-spacing:.2em}
+.rail-cap{letter-spacing:.24em}
+.rail-lbl{font-size:9.5px; letter-spacing:.1em; text-transform:none}
+.tier-tag{font-size:10.5px; letter-spacing:.14em}
+.prod-tag{font-size:10.5px; letter-spacing:.14em}
+.ctag{font-size:10.5px; letter-spacing:.14em}
+.pk{font-size:10px; letter-spacing:.06em}
+.pnum small{font-size:10px; letter-spacing:.04em; line-height:1.5}
+.pcard.txt .pnum{font-size:clamp(20px,1.7vw,23px); line-height:1.2}
+.step{display:flex; flex-direction:column}
+.step p{margin-bottom:18px}
+.stag{font-size:10px; letter-spacing:.04em; text-transform:none; margin-top:auto}
+.prod-tags li{font-size:10px; letter-spacing:.02em; text-transform:none}
+.bp-modes-t,.bp-side-t{font-size:10.5px; letter-spacing:.12em}
+.bp-extra span{letter-spacing:.06em; min-width:44px; font-size:10px}
+.crow span{font-size:10.5px; letter-spacing:.14em}
+.qcard figcaption b{font-size:10.5px; letter-spacing:.08em}
+.qcard figcaption span{font-size:12px; letter-spacing:-.01em}
+.hero-meta li{font-size:10px; letter-spacing:.04em; text-transform:none}
+.hero-meta b{font-size:24px}
+.art-card figcaption span{letter-spacing:.04em; font-size:9.5px}
+.chip{font-size:10px; letter-spacing:.04em; text-transform:none}
+.scroll-hint{letter-spacing:.2em}
+.hero-foot-tx{font-size:10px; letter-spacing:.06em; text-transform:none}
+.tier .price span{font-size:10.5px; letter-spacing:.06em; text-transform:none}
+.tier .price b{letter-spacing:-.01em}
+.pfoot{font-size:9.5px; letter-spacing:.06em; text-transform:none}
+.f-nav a{font-size:11px; letter-spacing:.08em}
+.link-arrow{font-size:11px; letter-spacing:.04em; text-transform:none}
+.tier-link{font-size:11px; letter-spacing:.04em; text-transform:none}
+.prod-go,.cgo{font-size:11px; letter-spacing:.04em; text-transform:none}
+.drawer-top{font-size:10.5px; letter-spacing:.18em}
+.drawer-foot p{letter-spacing:.02em}
+.bp-note{letter-spacing:-.005em; line-height:1.6}
+.btn{letter-spacing:-.015em}
+
