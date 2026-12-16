@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>S-Flip — Founded by Saeun Kim (Achiever) | Social Systems That Turn Views into Revenue</title>
 <meta name="description" content="We build the system that turns attention into revenue, not just views. Founded at 23, scaled three accounts from zero to 80K, 40K and 20K followers, and carried that method to 100+ students and five B2B industries. S-Flip · Achiever · HOOKPOD · Web Studio.">
-<meta name="theme-color" content="#0D0E0F">
+<meta name="theme-color" content="#050507">
 <meta property="og:type" content="website">
 <meta property="og:title" content="S-Flip — Founded by Saeun Kim (Achiever)">
 <meta property="og:description" content="Not an account that only racks up views — a system that turns them into revenue.">
@@ -19,6 +19,7 @@
 <link rel="canonical" href="https://achiever2520.github.io/sflip-main-page/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-500.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="assets/style.css">
@@ -43,13 +44,14 @@
 <body>
 <a class="skip" href="#proof">Skip to content</a>
 <div class="progress" aria-hidden="true"><span data-progress></span></div>
+<div class="gridlines" aria-hidden="true"><div class="gridlines-in"><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
 
 <!-- ================= NAV ================= -->
 <header class="nav" data-nav>
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="S-Flip — back to top">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="8" fill="#0D0E0F"/><text x="16" y="22.5" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="19" font-style="italic" fill="#F7F4ED">s</text></svg>
+        <svg viewBox="0 0 34 34" width="34" height="34"><circle cx="17" cy="17" r="16" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1"/><text x="17" y="23.4" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="20" font-style="italic" fill="currentColor">s</text></svg>
       </span>
       <span class="brand-tx">
         <b>S-Flip</b>
@@ -66,7 +68,7 @@
     </nav>
 
     <div class="nav-act">
-      <a class="btn btn-sm btn-ink magnetic" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">Book a 1:1<span class="sm-hide"> diagnostic</span></a>
+      <a class="btn btn-sm btn-line magnetic" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">Book a 1:1<span class="sm-hide"> diagnostic</span></a>
       <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" data-burger>
         <span></span><span></span>
       </button>
@@ -74,8 +76,24 @@
   </div>
 </header>
 
+<!-- section index rail (desktop) -->
+<aside class="rail" aria-label="Section index">
+  <span class="rail-cap" aria-hidden="true">INDEX</span>
+  <nav class="rail-list">
+    <a class="rail-item" href="#top" data-rail="top"><i aria-hidden="true"></i><span class="rail-num">00</span><span class="rail-lbl">Overview</span></a>
+    <a class="rail-item" href="#proof" data-rail="proof"><i aria-hidden="true"></i><span class="rail-num">01</span><span class="rail-lbl">Proof</span></a>
+    <a class="rail-item" href="#story" data-rail="story"><i aria-hidden="true"></i><span class="rail-num">02</span><span class="rail-lbl">Philosophy</span></a>
+    <a class="rail-item" href="#program" data-rail="program"><i aria-hidden="true"></i><span class="rail-num">03</span><span class="rail-lbl">Programs</span></a>
+    <a class="rail-item" href="#products" data-rail="products"><i aria-hidden="true"></i><span class="rail-num">04</span><span class="rail-lbl">Products</span></a>
+    <a class="rail-item" href="#reviews" data-rail="reviews"><i aria-hidden="true"></i><span class="rail-num">05</span><span class="rail-lbl">Reviews</span></a>
+    <a class="rail-item" href="#free" data-rail="free"><i aria-hidden="true"></i><span class="rail-num">06</span><span class="rail-lbl">Free guides</span></a>
+    <a class="rail-item" href="#contact" data-rail="contact"><i aria-hidden="true"></i><span class="rail-num">07</span><span class="rail-lbl">Contact</span></a>
+  </nav>
+</aside>
+
 <!-- mobile drawer -->
 <div class="drawer" id="drawer" data-drawer hidden>
+  <div class="drawer-top" aria-hidden="true"><span>S-Flip</span><span>Menu</span></div>
   <nav class="drawer-nav" aria-label="Mobile menu">
     <a href="#proof"><span>01</span>Proof</a>
     <a href="#story"><span>02</span>Philosophy</a>
@@ -85,60 +103,95 @@
     <a href="#contact"><span>06</span>1:1 &amp; Business</a>
   </nav>
   <div class="drawer-foot">
-    <a class="btn btn-red" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">Book a 1:1 diagnostic</a>
+    <a class="btn btn-primary" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">Book a 1:1 diagnostic</a>
     <p>9764kim@naver.com</p>
   </div>
 </div>
 
-<main id="top">
+<main>
 
 <!-- ================= HERO ================= -->
-<section class="hero" aria-labelledby="hero-h">
-  <div class="hero-grid-bg" aria-hidden="true"></div>
-  <div class="wrap hero-in">
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hero-inner">
     <div class="hero-copy">
       <p class="eyebrow reveal" data-reveal><span class="pulse" aria-hidden="true"></span>S-Flip · Founded by Saeun Kim (Achiever)</p>
 
       <h1 class="hero-h" id="hero-h">
-        <span class="mask"><span style="--d:.05s">Views are not the goal.</span></span>
-        <span class="mask"><span style="--d:.14s">A system that turns</span></span>
-        <span class="mask"><span style="--d:.23s">them <em>into revenue</em> is.</span></span>
+        <span class="mask"><span style="--d:.05s">S-Flip — social</span></span>
+        <span class="mask"><span style="--d:.16s">systems that turn</span></span>
+        <span class="mask"><span style="--d:.27s">views <em>into revenue.</em></span></span>
       </h1>
 
-      <p class="hero-sub reveal" data-reveal style="--d:.42s">
+      <p class="hero-tag reveal" data-reveal style="--d:.5s">Views are not the goal. A system that turns them into revenue is.</p>
+
+      <p class="hero-sub reveal" data-reveal style="--d:.58s">
         I started my first company at 23. Since then I have taken accounts from zero to
         <span class="nb">80K · 40K · 20K</span> followers and handed the same method to more than
         100 students and to companies in five industries. What I sell is not content —
         it is <b>a structure that works again next month</b>.
       </p>
 
-      <div class="hero-cta reveal" data-reveal style="--d:.5s">
-        <a class="btn btn-red magnetic" href="#free">
+      <div class="hero-cta reveal" data-reveal style="--d:.66s">
+        <a class="btn btn-primary magnetic" href="#free">
           Get the 5 free guides
           <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a class="btn btn-line" href="#b2b">Business &amp; B2B inquiry</a>
       </div>
 
-      <ul class="hero-meta reveal" data-reveal style="--d:.58s">
-        <li><b>23</b>started at</li>
-        <li><b>0 → 80K</b>followers</li>
-        <li><b>100+</b>students</li>
-        <li><b>3,000+</b>e-books sold</li>
+      <ul class="hero-meta reveal" data-reveal style="--d:.74s">
+        <li><b data-count="23">23</b>started at</li>
+        <li><b>0 → <span data-count="80" data-suffix="K">80K</span></b>followers</li>
+        <li><b data-count="100" data-suffix="+">100+</b>students</li>
+        <li><b data-count="3000" data-suffix="+" data-comma="1">3,000+</b>e-books sold</li>
       </ul>
     </div>
 
     <div class="hero-art" aria-hidden="true">
-      <figure class="stack s1" data-tilt data-tilt-max="8">
-        <div class="stack-img"><img src="assets/img/proof-wine.jpg" alt="" loading="eager"></div>
-        <figcaption><b>560K</b><span>Wine brand · 7 days</span></figcaption>
-      </figure>
-      <figure class="stack s2" data-tilt data-tilt-max="10">
-        <div class="stack-img"><img src="assets/img/proof-reel-1343k.jpg" alt="" loading="eager"></div>
+      <div class="art-glow"></div>
+      <div class="art-ring">
+        <div class="ring-breathe">
+          <svg class="ring-svg" viewBox="0 0 640 640" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="ringGrad" x1="80" y1="40" x2="560" y2="600" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".62"/>
+                <stop offset=".45" stop-color="#8FB6FF" stop-opacity=".3"/>
+                <stop offset="1" stop-color="#FFFFFF" stop-opacity=".06"/>
+              </linearGradient>
+              <radialGradient id="ringHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 320) rotate(90) scale(318)">
+                <stop offset=".6" stop-color="#5A86E8" stop-opacity="0"/>
+                <stop offset=".86" stop-color="#5A86E8" stop-opacity=".1"/>
+                <stop offset="1" stop-color="#8FB6FF" stop-opacity=".22"/>
+              </radialGradient>
+            </defs>
+            <circle cx="320" cy="320" r="310" fill="url(#ringHalo)"/>
+            <circle cx="320" cy="320" r="296" stroke="url(#ringGrad)" stroke-width="1.2"/>
+            <circle class="ring-arc" cx="320" cy="320" r="296" stroke="url(#ringGrad)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="420 1440" transform="rotate(118 320 320)"/>
+            <g class="ring-spin">
+              <circle cx="320" cy="320" r="296" stroke="#D7E4FF" stroke-opacity=".75" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 1860"/>
+              <circle cx="320" cy="320" r="296" stroke="#D7E4FF" stroke-opacity=".45" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="1 37"/>
+            </g>
+            <circle cx="320" cy="320" r="252" stroke="#ffffff" stroke-opacity=".09" stroke-width="1"/>
+            <g class="ring-spin-rev">
+              <circle cx="320" cy="320" r="252" stroke="#8FB6FF" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="2 16"/>
+            </g>
+            <circle cx="320" cy="320" r="204" stroke="#ffffff" stroke-opacity=".07" stroke-width="1" stroke-dasharray="1 9"/>
+          </svg>
+        </div>
+      </div>
+
+      <figure class="art-card art-main">
+        <img src="assets/img/proof-reel-1343k.jpg" alt="" loading="eager" width="388" height="596">
         <figcaption><b>1.34M</b><span>One reel · views</span></figcaption>
       </figure>
-      <span class="float-chip c1">Built for revenue</span>
-      <span class="float-chip c2">3 posts a week → weekly report</span>
+
+      <figure class="art-card art-card2">
+        <img src="assets/img/proof-wine.jpg" alt="" loading="eager" width="637" height="760">
+        <figcaption><b>560K</b><span>Wine brand · 7 days</span></figcaption>
+      </figure>
+
+      <span class="chip c1">Built for revenue</span>
+      <span class="chip c2">3 posts a week → weekly report</span>
     </div>
   </div>
 
@@ -149,12 +202,14 @@
 </section>
 
 <!-- ================= 01 PROOF ================= -->
-<section class="sec dark" id="proof" aria-labelledby="proof-h">
+<section class="sec sec-proof" id="proof" data-no="01" aria-labelledby="proof-h">
+  <span class="ghost-no" data-parallax="0.14" aria-hidden="true">01</span>
   <div class="wrap sec-head">
     <div class="meta-row">
       <span class="no">01</span>
       <span class="rule" aria-hidden="true"></span>
       <span class="lbl">Proof</span>
+      <span class="meta-end" aria-hidden="true">Screens on record</span>
     </div>
     <div class="head-grid">
       <h2 id="proof-h" class="reveal" data-reveal>These numbers aren't mine to claim.<br><em>The people I work with made them.</em></h2>
@@ -169,61 +224,61 @@
     <div class="marquee" data-marquee>
       <div class="marquee-track">
         <!-- set A -->
-        <article class="pcard" data-tilt data-tilt-max="6">
+        <article class="pcard">
           <div class="pimg"><img src="assets/img/proof-reel-2009k.jpg" alt="Screen showing 2.009 million views on an illustration account's reel" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Illustration</span><p class="pnum">2.009M<small>views</small></p><p class="pdesc">One reel turned the whole account around.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6">
+        <article class="pcard">
           <div class="pimg"><img src="assets/img/proof-reel-1343k.jpg" alt="Screen showing 1.343 million views on a reel" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Life abroad</span><p class="pnum">208 → 1.34M<small>followers → reel views</small></p><p class="pdesc">This came after we rebuilt the first three seconds.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6">
+        <article class="pcard">
           <div class="pimg"><img src="assets/img/proof-reel-993k.jpg" alt="Screen showing 993 thousand views on a reel" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Beauty</span><p class="pnum">993K<small>views</small></p><p class="pdesc">Same person, same account. Only the planning changed.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6">
+        <article class="pcard">
           <div class="pimg"><img src="assets/img/proof-reel-238k.jpg" alt="Screen showing 238 thousand views on a scholarship content post" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Informational</span><p class="pnum">238K<small>views</small></p><p class="pdesc">Informational content built to be saved.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6">
+        <article class="pcard">
           <div class="pimg"><img src="assets/img/proof-profile-20k.jpg" alt="Screen showing 20 thousand followers on a Korean-teaching account" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Korean teaching</span><p class="pnum">5 → 20K<small>followers</small></p><p class="pdesc">Once the topic narrowed, followers started to stay.</p></div>
         </article>
-        <article class="pcard txt" data-tilt data-tilt-max="6">
+        <article class="pcard txt">
           <div class="ptx"><span class="pk">Student · Craft studio</span><p class="pnum">KRW 1M → 14M<small>per month</small></p><p class="pdesc">The same workshop, after launching online.</p></div>
           <span class="pfoot">Achiever student</span>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6">
+        <article class="pcard">
           <div class="pimg"><img src="assets/img/proof-penlanner.jpg" alt="Order spreadsheet showing the 500-copy print run of the planner" loading="eager"></div>
           <div class="ptx"><span class="pk">Own product · Achiever</span><p class="pnum">500 copies<small>sold out</small></p><p class="pdesc">200 in two days, gone within a month.</p></div>
         </article>
 
         <!-- set B (duplicate for seamless loop) -->
-        <article class="pcard" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-reel-2009k.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Illustration</span><p class="pnum">2.009M<small>views</small></p><p class="pdesc">One reel turned the whole account around.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-reel-1343k.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Life abroad</span><p class="pnum">208 → 1.34M<small>followers → reel views</small></p><p class="pdesc">This came after we rebuilt the first three seconds.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-reel-993k.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Beauty</span><p class="pnum">993K<small>views</small></p><p class="pdesc">Same person, same account. Only the planning changed.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-reel-238k.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Informational</span><p class="pnum">238K<small>views</small></p><p class="pdesc">Informational content built to be saved.</p></div>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-profile-20k.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Student · Korean teaching</span><p class="pnum">5 → 20K<small>followers</small></p><p class="pdesc">Once the topic narrowed, followers started to stay.</p></div>
         </article>
-        <article class="pcard txt" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard txt" aria-hidden="true">
           <div class="ptx"><span class="pk">Student · Craft studio</span><p class="pnum">KRW 1M → 14M<small>per month</small></p><p class="pdesc">The same workshop, after launching online.</p></div>
           <span class="pfoot">Achiever student</span>
         </article>
-        <article class="pcard" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-penlanner.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Own product · Achiever</span><p class="pnum">500 copies<small>sold out</small></p><p class="pdesc">200 in two days, gone within a month.</p></div>
         </article>
@@ -232,52 +287,52 @@
 
     <div class="marquee marquee-rev" data-marquee>
       <div class="marquee-track">
-        <article class="pcard b2b" data-tilt data-tilt-max="6">
+        <article class="pcard b2b">
           <div class="pimg"><img src="assets/img/proof-meat.jpg" alt="Screen showing 430 thousand views on a butcher shop account" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Butcher</span><p class="pnum">10K → 430K<small>views</small></p><p class="pdesc">One post, right after the owner's session.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6">
+        <article class="pcard b2b">
           <div class="pimg"><img src="assets/img/proof-wine.jpg" alt="Screen showing 560 thousand views over seven days on a wine account" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Wine</span><p class="pnum">200K → 560K<small>7-day views</small></p><p class="pdesc">Same account. Only the way they use it changed.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6">
+        <article class="pcard b2b">
           <div class="pimg"><img src="assets/img/proof-dance.jpg" alt="Screen showing 43 thousand views and three franchise inquiries on a dance franchise account" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Dance</span><p class="pnum">43K<small>views · 3 franchise inquiries</small></p><p class="pdesc">Two months into staff training — inquiries from outside the capital.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6">
+        <article class="pcard b2b">
           <div class="pimg"><img src="assets/img/proof-clinic.jpg" alt="Screen showing 2,680 likes and 1,338 saves on a Gangnam clinic account" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Clinic</span><p class="pnum">2,680<small>likes · 1,338 saves</small></p><p class="pdesc">Saves come back later as inquiries.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6">
+        <article class="pcard b2b">
           <div class="pimg"><img src="assets/img/proof-pet.jpg" alt="Screen showing 336 likes and 352 comments on a pet products account" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Pet products</span><p class="pnum">2 → 336<small>likes · one hour</small></p><p class="pdesc">352 comments landed the same day.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6">
+        <article class="pcard b2b">
           <div class="pimg"><img src="assets/img/proof-b2b-40.jpg" alt="Review screen showing KRW 400,000 of first revenue from a group B2B consulting session" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Group session</span><p class="pnum">KRW 400K<small>first revenue</small></p><p class="pdesc">They made their first sale the day of the session.</p></div>
         </article>
 
-        <article class="pcard b2b" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard b2b" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-meat.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Butcher</span><p class="pnum">10K → 430K<small>views</small></p><p class="pdesc">One post, right after the owner's session.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard b2b" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-wine.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Wine</span><p class="pnum">200K → 560K<small>7-day views</small></p><p class="pdesc">Same account. Only the way they use it changed.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard b2b" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-dance.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Dance</span><p class="pnum">43K<small>views · 3 franchise inquiries</small></p><p class="pdesc">Two months into staff training — inquiries from outside the capital.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard b2b" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-clinic.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Clinic</span><p class="pnum">2,680<small>likes · 1,338 saves</small></p><p class="pdesc">Saves come back later as inquiries.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard b2b" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-pet.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Pet products</span><p class="pnum">2 → 336<small>likes · one hour</small></p><p class="pdesc">352 comments landed the same day.</p></div>
         </article>
-        <article class="pcard b2b" data-tilt data-tilt-max="6" aria-hidden="true">
+        <article class="pcard b2b" aria-hidden="true">
           <div class="pimg"><img src="assets/img/proof-b2b-40.jpg" alt="" loading="eager"></div>
           <div class="ptx"><span class="pk">Workshop · Group session</span><p class="pnum">KRW 400K<small>first revenue</small></p><p class="pdesc">They made their first sale the day of the session.</p></div>
         </article>
@@ -292,12 +347,14 @@
 </section>
 
 <!-- ================= 02 STORY ================= -->
-<section class="sec paper" id="story" aria-labelledby="story-h">
+<section class="sec sec-story" id="story" data-no="02" aria-labelledby="story-h">
+  <span class="ghost-no" data-parallax="0.14" aria-hidden="true">02</span>
   <div class="wrap">
     <div class="meta-row">
       <span class="no">02</span>
       <span class="rule" aria-hidden="true"></span>
       <span class="lbl">Why it doesn't sell</span>
+      <span class="meta-end" aria-hidden="true">The diagnosis</span>
     </div>
 
     <div class="story-top">
@@ -358,12 +415,14 @@
 </section>
 
 <!-- ================= 03 PROGRAM ================= -->
-<section class="sec paper2" id="program" aria-labelledby="program-h">
+<section class="sec sec-program" id="program" data-no="03" aria-labelledby="program-h">
+  <span class="ghost-no" data-parallax="0.14" aria-hidden="true">03</span>
   <div class="wrap">
     <div class="meta-row">
       <span class="no">03</span>
       <span class="rule" aria-hidden="true"></span>
       <span class="lbl">Programs</span>
+      <span class="meta-end" aria-hidden="true">The ladder</span>
     </div>
     <div class="head-grid">
       <h2 id="program-h" class="reveal" data-reveal>Start with what you can read today.<br>End with <em>a system your company keeps</em>.</h2>
@@ -371,7 +430,7 @@
     </div>
 
     <div class="ladder">
-      <article class="tier reveal" data-reveal style="--d:.02s">
+      <article class="tier reveal" data-reveal data-spotlight style="--d:.02s">
         <div class="tier-top">
           <span class="tier-tag">Entry</span>
           <h3>Achiever e-book<br>&amp; free guides</h3>
@@ -385,7 +444,7 @@
         <a class="tier-link" href="#free">Read the free guides first <span aria-hidden="true">→</span></a>
       </article>
 
-      <article class="tier reveal" data-reveal style="--d:.08s">
+      <article class="tier reveal" data-reveal data-spotlight style="--d:.08s">
         <div class="tier-top">
           <span class="tier-tag">One to one</span>
           <h3>1:1 One-Point<br>Setup Session</h3>
@@ -400,7 +459,7 @@
         <a class="tier-link" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">Open the form <span aria-hidden="true">→</span></a>
       </article>
 
-      <article class="tier tier-future reveal" data-reveal style="--d:.14s">
+      <article class="tier tier-future reveal" data-reveal data-spotlight style="--d:.14s">
         <div class="tier-top">
           <span class="tier-tag">Cohort</span>
           <h3>1,000 Followers<br>Monetization Project</h3>
@@ -459,7 +518,7 @@
           <p><span>After</span>Retainer plan, KRW 990,000 / month</p>
           <p><span>Add-on</span>1:1 practitioner training, 4 sessions / month, KRW 800,000</p>
         </div>
-        <a class="btn btn-red magnetic" href="https://achiever2520.github.io/sns-teamlead-subscription/" target="_blank" rel="noopener">
+        <a class="btn btn-primary magnetic" href="https://achiever2520.github.io/sns-teamlead-subscription/" target="_blank" rel="noopener">
           Request a business consultation
           <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
@@ -470,12 +529,14 @@
 </section>
 
 <!-- ================= 04 PRODUCTS ================= -->
-<section class="sec paper" id="products" aria-labelledby="products-h">
+<section class="sec sec-products" id="products" data-no="04" aria-labelledby="products-h">
+  <span class="ghost-no" data-parallax="0.14" aria-hidden="true">04</span>
   <div class="wrap">
     <div class="meta-row">
       <span class="no">04</span>
       <span class="rule" aria-hidden="true"></span>
       <span class="lbl">Products</span>
+      <span class="meta-end" aria-hidden="true">Built in-house</span>
     </div>
     <div class="head-grid">
       <h2 id="products-h" class="reveal" data-reveal>The things I use every day,<br>rebuilt as <em>products</em>.</h2>
@@ -483,11 +544,11 @@
     </div>
 
     <div class="prods">
-      <article class="prod reveal" data-reveal>
+      <article class="prod reveal" data-reveal data-spotlight>
         <a class="prod-link" href="https://achiever2520.github.io/hookpod/" target="_blank" rel="noopener">
           <div class="prod-shot">
             <div class="browser"><span></span><span></span><span></span><i>achiever2520.github.io/hookpod</i></div>
-            <img src="assets/img/hookpod.jpg" alt="HOOKPOD app screen" loading="lazy">
+            <img src="assets/img/hookpod.jpg" alt="HOOKPOD app screen" loading="lazy" width="1100" height="773">
           </div>
           <div class="prod-body">
             <div class="prod-head">
@@ -501,11 +562,11 @@
         </a>
       </article>
 
-      <article class="prod reveal" data-reveal style="--d:.1s">
+      <article class="prod reveal" data-reveal data-spotlight style="--d:.1s">
         <a class="prod-link" href="https://achiever2520.github.io/web-studio/" target="_blank" rel="noopener">
           <div class="prod-shot">
             <div class="browser"><span></span><span></span><span></span><i>achiever2520.github.io/web-studio</i></div>
-            <img src="assets/img/webstudio.jpg" alt="S-Flip Web Studio screen" loading="lazy">
+            <img src="assets/img/webstudio.jpg" alt="S-Flip Web Studio screen" loading="lazy" width="1100" height="541">
           </div>
           <div class="prod-body">
             <div class="prod-head">
@@ -523,12 +584,14 @@
 </section>
 
 <!-- ================= 05 REVIEWS ================= -->
-<section class="sec dark" id="reviews" aria-labelledby="reviews-h">
+<section class="sec sec-reviews" id="reviews" data-no="05" aria-labelledby="reviews-h">
+  <span class="ghost-no" data-parallax="0.14" aria-hidden="true">05</span>
   <div class="wrap sec-head">
     <div class="meta-row">
       <span class="no">05</span>
       <span class="rule" aria-hidden="true"></span>
       <span class="lbl">In their words</span>
+      <span class="meta-end" aria-hidden="true">Messages received</span>
     </div>
     <div class="head-grid">
       <h2 id="reviews-h" class="reveal" data-reveal>They explain it better<br>than <em>I could</em>.</h2>
@@ -558,17 +621,19 @@
 </section>
 
 <!-- ================= 06 FREE ================= -->
-<section class="sec paper2" id="free" aria-labelledby="free-h">
+<section class="sec sec-free" id="free" data-no="06" aria-labelledby="free-h">
+  <span class="ghost-no" data-parallax="0.14" aria-hidden="true">06</span>
   <div class="wrap free-in">
     <div class="free-left">
       <div class="meta-row">
         <span class="no">06</span>
         <span class="rule" aria-hidden="true"></span>
         <span class="lbl">Free</span>
+        <span class="meta-end" aria-hidden="true">No cost to start</span>
       </div>
       <h2 id="free-h" class="reveal" data-reveal>Try it before<br><em>you pay for it.</em></h2>
       <p class="reveal" data-reveal style="--d:.06s">The order to set up an account, the formula that earns real fans, and the mindset that gets you to revenue. Five guides, organised in Notion, sent when you leave an email in the form.</p>
-      <a class="btn btn-ink magnetic reveal" data-reveal style="--d:.12s" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">
+      <a class="btn btn-primary magnetic reveal" data-reveal style="--d:.12s" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">
         Get the 5 free guides
         <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
@@ -586,24 +651,26 @@
 </section>
 
 <!-- ================= 07 CONTACT ================= -->
-<section class="sec contact" id="contact" aria-labelledby="contact-h">
+<section class="sec contact" id="contact" data-no="07" aria-labelledby="contact-h">
+  <div class="contact-halo" aria-hidden="true"></div>
   <div class="wrap">
     <div class="meta-row">
       <span class="no">07</span>
       <span class="rule" aria-hidden="true"></span>
       <span class="lbl">Contact</span>
+      <span class="meta-end" aria-hidden="true">Start here</span>
     </div>
     <p class="contact-en reveal" data-reveal>Let's build the system.</p>
     <h2 id="contact-h" class="contact-h reveal" data-reveal style="--d:.06s">Let's start with what's<br> stuck right now.</h2>
 
     <div class="contact-grid">
-      <a class="cbox reveal" data-reveal style="--d:.02s" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">
+      <a class="cbox reveal" data-reveal data-spotlight style="--d:.02s" href="https://forms.gle/TxWN77qb5toHTcQp6" target="_blank" rel="noopener">
         <span class="ctag">Individual · 1:1</span>
         <h3>1:1 One-Point Setup</h3>
         <p>One hour, from account diagnosis to profile setup. Leave the form and we will find a time.</p>
         <span class="cgo">Open the form <span aria-hidden="true">→</span></span>
       </a>
-      <a class="cbox reveal" data-reveal style="--d:.08s" href="https://achiever2520.github.io/sns-teamlead-subscription/" target="_blank" rel="noopener">
+      <a class="cbox reveal" data-reveal data-spotlight style="--d:.08s" href="https://achiever2520.github.io/sns-teamlead-subscription/" target="_blank" rel="noopener">
         <span class="ctag">Company · B2B</span>
         <h3>S-Flip SNS Team Lead Subscription</h3>
         <p>Two dedicated directors and my own coaching to stand up an in-house social team. Schedule and quote are set after a call.</p>
@@ -635,7 +702,7 @@
   <div class="wrap footer-in">
     <div class="f-brand">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="8" fill="#F7F4ED"/><text x="16" y="22.5" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="19" font-style="italic" fill="#0D0E0F">s</text></svg>
+        <svg viewBox="0 0 34 34" width="34" height="34"><circle cx="17" cy="17" r="16" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1"/><text x="17" y="23.4" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="20" font-style="italic" fill="currentColor">s</text></svg>
       </span>
       <p><b>S-Flip</b><span>Saeun Kim · Founder &amp; CEO</span></p>
     </div>
@@ -650,6 +717,9 @@
       <p>© 2026 S-FLIP. All rights reserved.</p>
       <p class="f-note">Performance figures on this page come from screens provided by the people involved and do not guarantee results.</p>
     </div>
+  </div>
+  <div class="wrap f-word-wrap" aria-hidden="true">
+    <p class="f-word" data-parallax="-0.06">S-FLIP</p>
   </div>
 </footer>
 

@@ -12,15 +12,17 @@ untouched as the source of truth for copy, figures and links.
 ```
 index.html          the whole page (sections 01–07)
 favicon.svg         favicon
-assets/style.css    design system, layout, responsive rules
-assets/app.js       scroll reveal, magnetic CTA, 3D tilt, marquees, mobile drawer
+assets/style.css    dark editorial design system (grid lines, halo rings, serif display), layout, responsive rules
+assets/app.js       scroll reveal, count-up, hero pointer/scroll parallax, section spy rail, spotlight cards, magnetic CTA, mobile drawer
 assets/fonts/       Pretendard (variable) + Cormorant Garamond, self-hosted
 assets/img/         proof screenshots and product shots
+
+Design: near-black canvas (#050507), thin vertical grid lines, halo ring light, Cormorant Garamond editorial headlines with Pretendard body and monospace labels. All motion respects `prefers-reduced-motion`.
 ```
 
 ## Sections
 
-1. Hero — one-line identity, headline metrics, two primary CTAs
+1. Hero — editorial serif headline, halo ring art with proof cards, headline metrics (count-up), two primary CTAs
 2. Proof — two infinite marquees of real screens (B2C students, then B2B workshops)
 3. Philosophy — why good content doesn't sell, plus the five-step conversion system
 4. Programs — Entry (KRW 49,000) · 1:1 (KRW 350,000) · Cohort (Dec 28) and the B2B panel
