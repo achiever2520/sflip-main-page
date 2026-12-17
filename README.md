@@ -9,31 +9,17 @@ B2C 교육(성취자), B2B(S-FLIP SNS 팀장 구독), 프로덕트(HOOKPOD · WE
 ## Structure
 
 ```
-index.html          the whole page (sections 01–07), lang="ko"
-favicon.svg         favicon
-assets/style.css    dark editorial design system (grid lines, halo rings, serif display), layout,
-                    responsive rules + a Korean typography layer at the end
-assets/app.js       scroll reveal, count-up, hero pointer/scroll parallax, section spy rail,
-                    spotlight cards, magnetic CTA, mobile drawer
-assets/fonts/       Pretendard (variable) · Cormorant Garamond (Latin) · Noto Serif KR (subset Hangul)
-assets/img/         proof screenshots and product shots
+index.html          전체 페이지, lang="ko"
+assets/style.css    디자인 전체 (밝은 면 + 어두운 "빛나는 커서" 구간)
+assets/app.js       휴대폰 뒤집기, 회전하는 화면 링(WebGL), 실적 뷰어, 커서 문구, 모바일 메뉴
+assets/fonts/       Pretendard (한글·본문) · Newsreader (영문 슬로건·숫자)
+assets/img/         실적 화면과 제품 화면 (*-masked: 계정 아이디·얼굴을 가린 버전)
 ```
-
-## Typography
-
-- 라틴 문자와 숫자: **Cormorant Garamond**, 한글: **Noto Serif KR**(400/500/600) — `--serif` 스택에서
-  문자 단위로 자동 분기하므로 `S-FLIP`, `1.34M` 같은 라틴 표기는 그대로 세리프 디스플레이로 남는다.
-- 본문·라벨: **Pretendard**. 모노 라벨 스택에도 Pretendard를 넣어 한글이 시스템 폰트로 새지 않게 했다.
-- 원화 금액처럼 숫자와 한글이 붙는 표기는 `--serif-ko`(Noto Serif KR 우선)로 통일해 `원`만 커 보이는
-  현상을 없앴다.
-- `Noto Serif KR`은 이 페이지에 등장하는 글자만 담은 서브셋(3 weight, 약 200KB)이라 로딩이 가볍다.
-  문구를 크게 고쳐 새 글자가 생기면 서브셋을 다시 만들어야 한다(폴백: AppleMyungjo · Batang).
-- 한글에는 이탤릭이 없으므로 강조는 기울임 대신 그라디언트·굵기로 처리했다(`font-style:normal`).
 
 ## Sections
 
-1. Hero — 3줄 마스크 리빌 헤드라인, 헤일로 링 아트 + 실증 카드, 카운트업 지표, CTA 2개
-2. 실적 — B2C 수강생 / B2B 워크숍 두 줄 무한 마퀴
+1. Hero — "SNS can flip your life." + 뒤집히는 휴대폰과 회전하는 화면 링
+2. 실적 — 수강생 / 기업 워크숍 탭, 숫자를 고르면 증거 화면이 뒤집혀 바뀜
 3. 철학 — 잘 만든 콘텐츠가 팔리지 않는 이유 + 5단계 전환 시스템
 4. 프로그램 — 입문 49,000원 · 1:1 350,000원 · 코호트(12월 28일) + B2B 패널
 5. 프로덕트 — HOOKPOD · WEB STUDIO
@@ -46,12 +32,6 @@ Static site, no build step. GitHub Pages serves the `main` branch root (`/`), an
 keeps the `assets/` folder untouched by Jekyll.
 
 Live at `https://achiever2520.github.io/sflip-main-page/` (remote `pages`).
-
-## QA
-
-At 1440×900 and 390×844 the page is checked for: HTTP 200, zero console errors, zero horizontal
-overflow, every image loaded, no clipped text, no stray English UI copy, and working marquee,
-reveal, count-up, section rail, magnetic button and mobile drawer behaviour.
 
 ## Copy rules
 
